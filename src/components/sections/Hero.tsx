@@ -37,7 +37,7 @@ export const Hero = () => {
             <h1 className="font-display text-5xl normal-case leading-none tracking-tight text-foreground md:text-7xl">
               Il tuo sito non ti porta clienti?
               <br />
-              <span className="font-normal italic text-muted-foreground">Landing in 7 giorni</span> da 350€.
+              <span className="font-normal italic text-muted-foreground">Landing in 7 giorni</span> da <s className="font-normal text-muted-foreground">500</s> 299.
             </h1>
             <p className="max-w-2xl font-sans text-lg leading-relaxed text-muted-foreground">
               Per ristoranti e attività locali: una landing page su misura, pronta in 7 giorni, fatta per
@@ -61,7 +61,7 @@ export const Hero = () => {
             </p>
             <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center">
               <a
-                href={whatsappLink("Ciao Gianluca, vorrei informazioni sulla landing in 7 giorni da 350€")}
+                href={whatsappLink("Ciao Gianluca, vorrei informazioni sulla landing in 7 giorni da 299€")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 font-mono text-[11px] uppercase tracking-wider font-semibold text-accent-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
