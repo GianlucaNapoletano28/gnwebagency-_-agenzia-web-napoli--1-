@@ -12,7 +12,7 @@ const categories = [
     items: [
       {
         question: "Quanto costa un sito web con GnWebAgency?",
-        answer: "La landing page parte da 299€ ed è pronta in 7 giorni. Il costo finale dipende dalla complessità del progetto: numero di pagine, funzionalità specifiche (come prenotazioni o e-commerce), livello di personalizzazione del design e integrazioni esterne. Offriamo preventivi trasparenti e personalizzati per adattarci al budget di ogni piccola attività a Napoli e in Italia."
+        answer: "La landing page parte da 399€ ed è pronta in 7 giorni. Il costo finale dipende dalla complessità del progetto: numero di pagine, funzionalità specifiche (come prenotazioni o e-commerce), livello di personalizzazione del design e integrazioni esterne. Offriamo preventivi trasparenti e personalizzati per adattarci al budget di ogni piccola attività a Napoli e in Italia."
       },
       {
         question: "Quanto tempo serve per creare un sito web?",
@@ -20,11 +20,11 @@ const categories = [
       },
       {
         question: "Cosa include il vostro servizio base?",
-        answer: "La landing page da 299€ include: design moderno, sviluppo tecnico, registrazione dominio (1° anno), configurazione hosting, SEO on-page, ottimizzazione mobile responsive e collegamento social. È la soluzione ideale per professionisti e piccoli negozi."
+        answer: "La landing page da 399€ include: design moderno, sviluppo tecnico, registrazione dominio (1° anno), configurazione hosting, SEO on-page, ottimizzazione mobile responsive e collegamento social. È la soluzione ideale per professionisti e piccoli negozi."
       },
       {
         question: "Si può pagare a rate?",
-        answer: "Attualmente, per mantenere i nostri prezzi di partenza estremamente competitivi (da 299€), non offriamo la possibilità di pagamento rateizzato. Il pagamento è diviso in due tranche: acconto per l'avvio e saldo alla consegna."
+        answer: "Attualmente, per mantenere i nostri prezzi di partenza estremamente competitivi (da 399€), non offriamo la possibilità di pagamento rateizzato. Il pagamento è diviso in due tranche: acconto per l'avvio e saldo alla consegna."
       },
       {
         question: "Quanto costa il dominio e l'hosting?",

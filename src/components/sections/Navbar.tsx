@@ -65,7 +65,7 @@ export const Navbar = () => {
           </div>
 
           <a
-            href={whatsappLink("Ciao Gianluca, vorrei informazioni sulla landing in 7 giorni da 299€")}
+            href={whatsappLink("Ciao Gianluca, vorrei informazioni sulla landing in 7 giorni da 399€")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-lg bg-accent px-4 py-2 font-mono text-[11px] uppercase tracking-wider font-semibold text-accent-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
