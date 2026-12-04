@@ -65,18 +65,6 @@ export interface Lavoro {
 
 export const LAVORI: Lavoro[] = [
   {
-    slug: "condass",
-    titolo: "Condass",
-    cliente: "Condass S.r.l.",
-    settore: "Climatizzazione industriale · B2B",
-    citta: "San Sebastiano al Vesuvio (NA)",
-    anno: 2026,
-    servizi: ["Design", "Sviluppo", "SEO locale", "Form richiesta intervento"],
-    url: "https://condass.it/",
-    immagine: "/works/condass.webp",
-    metriche: [{ label: "Accessibilità", value: "100/100" }],
-  },
-  {
     slug: "svanurfpv",
     titolo: "SvanurFPV",
     cliente: "Svanur FPV",
@@ -86,6 +74,18 @@ export const LAVORI: Lavoro[] = [
     servizi: ["Design", "Sviluppo", "SEO", "Video"],
     url: "https://www.svanurfpv.com/",
     immagine: "/works/svanurfpv.webp",
+    metriche: [{ label: "Accessibilità", value: "100/100" }],
+  },
+  {
+    slug: "condass",
+    titolo: "Condass",
+    cliente: "Condass S.r.l.",
+    settore: "Climatizzazione industriale · B2B",
+    citta: "San Sebastiano al Vesuvio (NA)",
+    anno: 2026,
+    servizi: ["Design", "Sviluppo", "SEO locale", "Form richiesta intervento"],
+    url: "https://condass.it/",
+    immagine: "/works/condass.webp",
     metriche: [{ label: "Accessibilità", value: "100/100" }],
   },
   {
