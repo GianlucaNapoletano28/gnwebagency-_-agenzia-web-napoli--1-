@@ -77,6 +77,18 @@ export const LAVORI: Lavoro[] = [
     metriche: [{ label: "Accessibilità", value: "100/100" }],
   },
   {
+    slug: "svanurfpv",
+    titolo: "SvanurFPV",
+    cliente: "Svanur FPV",
+    settore: "Pilota drone e FPV · Islanda",
+    citta: "Reykjavík",
+    anno: 2026,
+    servizi: ["Design", "Sviluppo", "SEO", "Video"],
+    url: "https://www.svanurfpv.com/",
+    immagine: "/works/svanurfpv.webp",
+    metriche: [{ label: "Accessibilità", value: "100/100" }],
+  },
+  {
     slug: "terrazza-partenopea",
     titolo: "Terrazza Partenopea",
     cliente: "Terrazza Partenopea",
